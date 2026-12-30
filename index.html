@@ -3,7 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>عمارة واسط</title>
+<title>عمارة واسط: المشاريع المعمارية المنفذة في محافظة واسط</title>
+<meta name="description" content="أرشيف مفتوح للمشاريع المعمارية المنفذة في محافظة واسط، العراق: سدة الكوت، ملعب الكوت الأولمبي، جسر الأحرار، مباني جامعة واسط وغيرها، ببياناتها ومصادرها.">
+<meta name="google-site-verification" content="mjMEM80xcurr6W6Pe6UQu35-JW2th5qX3CmNMZcqvXs">
+<link rel="canonical" href="https://wassitarch.archibaqer.workers.dev/">
+<meta property="og:type" content="website"><meta property="og:locale" content="ar_IQ">
+<meta property="og:title" content="عمارة واسط"><meta property="og:description" content="أرشيف مفتوح للمشاريع المعمارية المنفذة في محافظة واسط، العراق: سدة الكوت، ملعب الكوت الأولمبي، جسر الأحرار، مباني جامعة واسط وغيرها، ببياناتها ومصادرها."><meta property="og:url" content="https://wassitarch.archibaqer.workers.dev/">
 <meta name="claude:search" content="موقع أرشيف للمشاريع المعمارية المنفذة في محافظة واسط. يبحث الزائر عن مشروع ويصفّي حسب النوع والمدينة، ثم يفتح صفحة فيها البيانات والرسوم والمصادر. تصميم عربي بلون الطابوق الأصفر ولون دجلة مع رسم لسدة الكوت. Architecture archive, project directory, Wasit, Kut, Iraq.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Reem+Kufi:wght@600;700&display=swap">
 <style>
@@ -201,7 +206,7 @@ $('chips').addEventListener('click',v=>{const b=v.target.closest('button');if(b)
 const show=()=>{
  const id=location.hash.slice(1),p=projects.find(x=>x.id===id);
  $('home').hidden=!!p;$('page').hidden=!p;
- document.title=p?p.name+'، عمارة واسط':'عمارة واسط';
+ document.title=p?p.name+'، عمارة واسط':'عمارة واسط: المشاريع المعمارية المنفذة في محافظة واسط';
  if(!p){if(id&&$(id))$(id).scrollIntoView();return}
  $('page').innerHTML=`<div class="band top"><a class="back" href="#projects">كل المشاريع</a><h1>${e(p.name)}</h1><p>${e(p.about)}</p></div>
  <div class="band body"><div><section>${pic(p)}${p.photos.length?'':'<p class="cap">رسم توضيحي مؤقت، وليس مخططاً رسمياً.</p>'}${p.photos.length>1?`<div class="shots">${p.photos.slice(1).map(s=>`<img src="${e(s)}" alt="${e(p.name)}" loading="lazy">`).join('')}</div>`:''}</section>
