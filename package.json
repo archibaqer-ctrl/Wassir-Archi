@@ -1,0 +1,8 @@
+{
+  "name": "wassitarch",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "mkdir -p public && find . -maxdepth 1 -type f \\( -iname '*.html' -o -iname '*.webp' -o -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.png' -o -iname '*.pdf' \\) -exec cp {} public/ \\;"
+  }
+}
